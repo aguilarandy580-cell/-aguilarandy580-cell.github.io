@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EMOTICARD</title>
+
+<style>
+
+/* RESET */
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:#0f0f1a;
+color:white;
+overflow-x:hidden;
+}
+
+/* NAVBAR */
+.navbar{
+position:fixed;
+top:0;
+width:100%;
+height:80px; /* más compacta */
+background:rgba(20,20,40,0.9);
+backdrop-filter:blur(8px);
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:0 60px;
+z-index:1000;
+}
+
+.logo img{
+height:60px; /* más grande */
+width:auto;
+}
+
+.menu-derecha{
+display:flex;
+gap:25px;
+align-items:center;
+}
+
+.cart{
+cursor:pointer;
+}
+
+.login{
+cursor:pointer;
+padding:8px 18px;
+background:#9B5CFB;
+border-radius:20px;
+transition:.3s;
+}
+
+.login:hover{
+background:#b784ff;
+}
+
+/* PARTICULAS */
+#particles-js{
+position:fixed;
+width:100%;
+height:100%;
+top:0;
+left:0;
+z-index:0;
+}
+
+/* Todo encima de partículas */
+body > *:not(#particles-js){
+position:relative;
+z-index:2;
+}
+
+/* CONTENIDO */
+.contenido{
+padding-top:70px; /* lo más arriba posible sin encimar */
+padding-left:10%;
+padding-right:10%;
+text-align:center;
+}
+
+h1{
+margin-bottom:25px;
+color:#9B5CFB;
+font-size:38px;
+}
+
+/* GALERIA */
+.galeria{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:30px;
+}
+
+.card{
+width:220px;
+border-radius:15px;
+overflow:hidden;
+transition:.4s;
+cursor:pointer;
+}
+
+.card img{
+width:100%;
+display:block;
+border-radius:15px;
+}
+
+.card:hover{
+transform:scale(1.08);
+box-shadow:0 10px 30px rgba(155,92,251,.6);
+}
+
+</style>
+</head>
+<body>
+
+<div id="particles-js"></div>
+
+<div class="navbar">
+    <div class="logo">
+        <img src="logo.png" alt="logo">
+    </div>
+
+    <div class="menu-derecha">
+        <div class="cart" onclick="location.href='tienda.html'">
+            🛒 Tienda
+        </div>
+
+        <div class="login" onclick="location.href='login.html'">
+            🔐 Login
+        </div>
+    </div>
+</div>
+
+<div class="contenido">
+<h1>Elige tu emoción</h1>
+
+<div class="galeria">
+
+<a href="alegria.html" class="card">
+<img src="alegria.jpg">
+</a>
+
+<a href="tristeza.html" class="card">
+<img src="tristeza.jpg">
+</a>
+
+<a href="enojo.html" class="card">
+<img src="enojo.jpg">
+</a>
+
+<a href="miedo.html" class="card">
+<img src="miedo.jpg">
+</a>
+
+<a href="desagrado.html" class="card">
+<img src="desagrado.jpg">
+</a>
+
+<a href="verguenza.html" class="card">
+<img src="verguenza.jpg">
+</a>
+
+<a href="ansiedad.html" class="card">
+<img src="ansiedad.jpg">
+</a>
+
+<a href="envidia.html" class="card">
+<img src="envidia.jpg">
+</a>
+
+</div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+
+<script>
+particlesJS("particles-js", {
+particles: {
+number: { value: 80 },
+color: { value: "#9B5CFB" },
+shape: { type: "circle" },
+opacity: { value: 0.5 },
+size: { value: 4, random: true },
+line_linked: {
+enable: true,
+distance: 150,
+color: "#9B5CFB",
+opacity: 0.4,
+width: 2
+},
+move: { enable: true, speed: 4 }
+}
+});
+</script>
+
+</body>
+</html>
